@@ -8,6 +8,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationDidFinishLaunching(_ notification: Notification) {
+        MainMenu.install()
         AppController.shared.start(options: options)
     }
 
